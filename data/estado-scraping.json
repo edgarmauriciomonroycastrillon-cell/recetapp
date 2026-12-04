@@ -1,21 +1,23 @@
 {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "farmacias": {
     "La Rebaja": {
-      "consultas_ok": 22,
-      "consultas_error": 0,
-      "productos": 644,
-      "filas": 205,
-      "errores": [],
+      "consultas_ok": 21,
+      "consultas_error": 1,
+      "productos": 610,
+      "filas": 198,
+      "errores": [
+        "acetilsalicilico: HTTP Error 500: Internal Server Error"
+      ],
       "descartes": {
-        "combinación": 206,
-        "no disponible": 99,
-        "forma líquida": 60,
-        "sobre": 5,
-        "sin concentración": 40,
+        "combinación": 196,
+        "no disponible": 89,
+        "forma líquida": 61,
+        "sobre": 3,
+        "sin concentración": 36,
         "producto para gripa": 6,
         "fuera de la lista": 10,
-        "oferta de paquete": 4,
+        "oferta de paquete": 2,
         "forma no oral sólida": 11,
         "sin principio activo en el nombre": 1
       }
@@ -24,7 +26,7 @@
       "consultas_ok": 22,
       "consultas_error": 0,
       "productos": 527,
-      "filas": 205,
+      "filas": 206,
       "errores": [],
       "descartes": {
         "combinación": 156,
@@ -33,7 +35,7 @@
         "forma líquida": 24,
         "producto para gripa": 3,
         "sin concentración": 5,
-        "no disponible": 25,
+        "no disponible": 24,
         "oferta de paquete": 2,
         "sin unidades": 4,
         "forma no oral sólida": 10,
@@ -41,19 +43,22 @@
       }
     },
     "Olímpica": {
-      "consultas_ok": 22,
-      "consultas_error": 0,
-      "productos": 203,
-      "filas": 124,
-      "errores": [],
+      "consultas_ok": 20,
+      "consultas_error": 2,
+      "productos": 183,
+      "filas": 111,
+      "errores": [
+        "ibuprofeno: HTTP Error 500: Internal Server Error",
+        "acetilsalicilico: HTTP Error 500: Internal Server Error"
+      ],
       "descartes": {
-        "combinación": 27,
-        "sin concentración": 3,
-        "sin unidades": 2,
-        "sin principio activo en el nombre": 30,
+        "combinación": 24,
+        "sin concentración": 2,
+        "sin unidades": 1,
+        "sin principio activo en el nombre": 29,
         "forma líquida": 13,
         "forma no oral sólida": 2,
-        "oferta de paquete": 2
+        "oferta de paquete": 1
       }
     }
   }
