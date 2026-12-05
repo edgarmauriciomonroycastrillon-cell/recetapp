@@ -1,23 +1,21 @@
 {
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-05",
   "farmacias": {
     "La Rebaja": {
-      "consultas_ok": 21,
-      "consultas_error": 1,
-      "productos": 610,
-      "filas": 198,
-      "errores": [
-        "acetilsalicilico: HTTP Error 500: Internal Server Error"
-      ],
+      "consultas_ok": 22,
+      "consultas_error": 0,
+      "productos": 646,
+      "filas": 210,
+      "errores": [],
       "descartes": {
-        "combinación": 196,
-        "no disponible": 89,
+        "combinación": 208,
+        "no disponible": 94,
         "forma líquida": 61,
-        "sobre": 3,
-        "sin concentración": 36,
+        "sobre": 5,
+        "sin concentración": 39,
         "producto para gripa": 6,
+        "oferta de paquete": 4,
         "fuera de la lista": 10,
-        "oferta de paquete": 2,
         "forma no oral sólida": 11,
         "sin principio activo en el nombre": 1
       }
@@ -43,22 +41,19 @@
       }
     },
     "Olímpica": {
-      "consultas_ok": 20,
-      "consultas_error": 2,
-      "productos": 183,
-      "filas": 111,
-      "errores": [
-        "ibuprofeno: HTTP Error 500: Internal Server Error",
-        "acetilsalicilico: HTTP Error 500: Internal Server Error"
-      ],
+      "consultas_ok": 22,
+      "consultas_error": 0,
+      "productos": 203,
+      "filas": 123,
+      "errores": [],
       "descartes": {
-        "combinación": 24,
-        "sin concentración": 2,
-        "sin unidades": 1,
-        "sin principio activo en el nombre": 29,
+        "combinación": 28,
+        "sin concentración": 3,
+        "sin unidades": 2,
+        "sin principio activo en el nombre": 30,
         "forma líquida": 13,
         "forma no oral sólida": 2,
-        "oferta de paquete": 1
+        "oferta de paquete": 2
       }
     }
   }
