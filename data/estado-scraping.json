@@ -1,15 +1,15 @@
 {
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-06",
   "farmacias": {
     "La Rebaja": {
       "consultas_ok": 22,
       "consultas_error": 0,
       "productos": 646,
-      "filas": 210,
+      "filas": 209,
       "errores": [],
       "descartes": {
         "combinación": 208,
-        "no disponible": 94,
+        "no disponible": 95,
         "forma líquida": 61,
         "sobre": 5,
         "sin concentración": 39,
@@ -44,10 +44,10 @@
       "consultas_ok": 22,
       "consultas_error": 0,
       "productos": 203,
-      "filas": 123,
+      "filas": 122,
       "errores": [],
       "descartes": {
-        "combinación": 28,
+        "combinación": 29,
         "sin concentración": 3,
         "sin unidades": 2,
         "sin principio activo en el nombre": 30,
