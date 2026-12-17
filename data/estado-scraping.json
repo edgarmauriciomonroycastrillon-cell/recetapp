@@ -1,11 +1,11 @@
 {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "farmacias": {
     "La Rebaja": {
       "consultas_ok": 22,
       "consultas_error": 0,
-      "productos": 617,
-      "filas": 209,
+      "productos": 618,
+      "filas": 210,
       "errores": [],
       "descartes": {
         "combinación": 208,
@@ -23,8 +23,8 @@
     "Locatel": {
       "consultas_ok": 22,
       "consultas_error": 0,
-      "productos": 527,
-      "filas": 205,
+      "productos": 528,
+      "filas": 206,
       "errores": [],
       "descartes": {
         "combinación": 156,
@@ -44,14 +44,14 @@
       "consultas_ok": 22,
       "consultas_error": 0,
       "productos": 203,
-      "filas": 125,
+      "filas": 122,
       "errores": [],
       "descartes": {
-        "combinación": 27,
+        "combinación": 29,
         "sin concentración": 3,
         "sin unidades": 2,
         "sin principio activo en el nombre": 30,
-        "forma líquida": 12,
+        "forma líquida": 13,
         "forma no oral sólida": 2,
         "oferta de paquete": 2
       }
