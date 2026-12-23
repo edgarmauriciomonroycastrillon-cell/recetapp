@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-22",
+  "fecha": "2026-12-23",
   "farmacias": {
     "La Rebaja": {
       "consultas_ok": 22,
       "consultas_error": 0,
-      "productos": 617,
+      "productos": 616,
       "filas": 206,
       "errores": [],
       "descartes": {
-        "combinación": 208,
+        "combinación": 207,
         "no disponible": 77,
         "forma líquida": 57,
         "sobre": 5,
@@ -21,36 +21,38 @@
       }
     },
     "Locatel": {
-      "consultas_ok": 22,
-      "consultas_error": 0,
-      "productos": 528,
-      "filas": 206,
-      "errores": [],
+      "consultas_ok": 21,
+      "consultas_error": 1,
+      "productos": 504,
+      "filas": 193,
+      "errores": [
+        "ibuprofeno: HTTP Error 503: Service Unavailable"
+      ],
       "descartes": {
-        "combinación": 156,
+        "combinación": 145,
         "fuera de la lista": 60,
-        "sin principio activo en el nombre": 49,
-        "forma líquida": 24,
+        "sin principio activo en el nombre": 47,
+        "forma líquida": 22,
         "producto para gripa": 3,
         "sin concentración": 5,
         "no disponible": 25,
-        "oferta de paquete": 2,
         "sin unidades": 4,
         "forma no oral sólida": 10,
-        "sobre": 2
+        "sobre": 2,
+        "oferta de paquete": 1
       }
     },
     "Olímpica": {
       "consultas_ok": 22,
       "consultas_error": 0,
-      "productos": 201,
-      "filas": 120,
+      "productos": 202,
+      "filas": 123,
       "errores": [],
       "descartes": {
-        "combinación": 29,
+        "combinación": 28,
         "sin concentración": 3,
         "sin unidades": 2,
-        "sin principio activo en el nombre": 30,
+        "sin principio activo en el nombre": 29,
         "forma líquida": 13,
         "forma no oral sólida": 2,
         "oferta de paquete": 2
