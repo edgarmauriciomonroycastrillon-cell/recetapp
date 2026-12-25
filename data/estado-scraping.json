@@ -1,20 +1,18 @@
 {
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-25",
   "farmacias": {
     "La Rebaja": {
-      "consultas_ok": 21,
-      "consultas_error": 1,
-      "productos": 585,
-      "filas": 194,
-      "errores": [
-        "acetilsalicilico: HTTP Error 500: Internal Server Error"
-      ],
+      "consultas_ok": 22,
+      "consultas_error": 0,
+      "productos": 617,
+      "filas": 206,
+      "errores": [],
       "descartes": {
-        "combinación": 199,
-        "no disponible": 73,
+        "combinación": 208,
+        "no disponible": 77,
         "forma líquida": 57,
-        "sobre": 3,
-        "sin concentración": 32,
+        "sobre": 5,
+        "sin concentración": 37,
         "producto para gripa": 6,
         "oferta de paquete": 2,
         "fuera de la lista": 10,
@@ -23,24 +21,22 @@
       }
     },
     "Locatel": {
-      "consultas_ok": 21,
-      "consultas_error": 1,
-      "productos": 497,
-      "filas": 200,
-      "errores": [
-        "diclofenaco: HTTP Error 500: Internal Server Error"
-      ],
+      "consultas_ok": 22,
+      "consultas_error": 0,
+      "productos": 528,
+      "filas": 206,
+      "errores": [],
       "descartes": {
-        "combinación": 145,
+        "combinación": 156,
         "fuera de la lista": 60,
-        "sin principio activo en el nombre": 48,
-        "forma líquida": 18,
+        "sin principio activo en el nombre": 49,
+        "forma líquida": 24,
         "producto para gripa": 3,
-        "sin concentración": 4,
-        "no disponible": 24,
+        "sin concentración": 5,
+        "no disponible": 25,
         "oferta de paquete": 2,
         "sin unidades": 4,
-        "forma no oral sólida": 1,
+        "forma no oral sólida": 10,
         "sobre": 2
       }
     },
@@ -48,14 +44,14 @@
       "consultas_ok": 22,
       "consultas_error": 0,
       "productos": 202,
-      "filas": 124,
+      "filas": 123,
       "errores": [],
       "descartes": {
         "combinación": 28,
         "sin concentración": 3,
         "sin unidades": 2,
         "sin principio activo en el nombre": 29,
-        "forma líquida": 12,
+        "forma líquida": 13,
         "forma no oral sólida": 2,
         "oferta de paquete": 2
       }
