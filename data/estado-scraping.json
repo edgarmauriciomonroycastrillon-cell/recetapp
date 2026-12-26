@@ -1,15 +1,17 @@
 {
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-26",
   "farmacias": {
     "La Rebaja": {
-      "consultas_ok": 22,
-      "consultas_error": 0,
-      "productos": 617,
-      "filas": 206,
-      "errores": [],
+      "consultas_ok": 21,
+      "consultas_error": 1,
+      "productos": 581,
+      "filas": 194,
+      "errores": [
+        "metformina: HTTP Error 500: Internal Server Error"
+      ],
       "descartes": {
-        "combinación": 208,
-        "no disponible": 77,
+        "combinación": 186,
+        "no disponible": 75,
         "forma líquida": 57,
         "sobre": 5,
         "sin concentración": 37,
@@ -44,10 +46,10 @@
       "consultas_ok": 22,
       "consultas_error": 0,
       "productos": 202,
-      "filas": 123,
+      "filas": 124,
       "errores": [],
       "descartes": {
-        "combinación": 28,
+        "combinación": 27,
         "sin concentración": 3,
         "sin unidades": 2,
         "sin principio activo en el nombre": 29,
