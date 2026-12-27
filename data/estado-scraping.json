@@ -1,22 +1,23 @@
 {
-  "fecha": "2026-12-26",
+  "fecha": "2026-12-27",
   "farmacias": {
     "La Rebaja": {
-      "consultas_ok": 21,
-      "consultas_error": 1,
-      "productos": 581,
-      "filas": 194,
+      "consultas_ok": 20,
+      "consultas_error": 2,
+      "productos": 580,
+      "filas": 191,
       "errores": [
-        "metformina: HTTP Error 500: Internal Server Error"
+        "losartan: HTTP Error 500: Internal Server Error",
+        "rosuvastatina: HTTP Error 500: Internal Server Error"
       ],
       "descartes": {
-        "combinación": 186,
-        "no disponible": 75,
+        "combinación": 195,
         "forma líquida": 57,
         "sobre": 5,
         "sin concentración": 37,
         "producto para gripa": 6,
         "oferta de paquete": 2,
+        "no disponible": 68,
         "fuera de la lista": 10,
         "forma no oral sólida": 11,
         "sin principio activo en el nombre": 1
@@ -49,11 +50,11 @@
       "filas": 124,
       "errores": [],
       "descartes": {
-        "combinación": 27,
+        "combinación": 28,
         "sin concentración": 3,
         "sin unidades": 2,
         "sin principio activo en el nombre": 29,
-        "forma líquida": 13,
+        "forma líquida": 12,
         "forma no oral sólida": 2,
         "oferta de paquete": 2
       }
