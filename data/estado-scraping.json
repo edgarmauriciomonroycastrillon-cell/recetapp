@@ -1,23 +1,20 @@
 {
-  "fecha": "2026-12-27",
+  "fecha": "2026-12-28",
   "farmacias": {
     "La Rebaja": {
-      "consultas_ok": 20,
-      "consultas_error": 2,
-      "productos": 580,
-      "filas": 191,
-      "errores": [
-        "losartan: HTTP Error 500: Internal Server Error",
-        "rosuvastatina: HTTP Error 500: Internal Server Error"
-      ],
+      "consultas_ok": 22,
+      "consultas_error": 0,
+      "productos": 617,
+      "filas": 205,
+      "errores": [],
       "descartes": {
-        "combinación": 195,
+        "combinación": 207,
+        "no disponible": 79,
         "forma líquida": 57,
         "sobre": 5,
         "sin concentración": 37,
         "producto para gripa": 6,
         "oferta de paquete": 2,
-        "no disponible": 68,
         "fuera de la lista": 10,
         "forma no oral sólida": 11,
         "sin principio activo en el nombre": 1
