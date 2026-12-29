@@ -1,15 +1,15 @@
 {
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "farmacias": {
     "La Rebaja": {
       "consultas_ok": 22,
       "consultas_error": 0,
       "productos": 617,
-      "filas": 205,
+      "filas": 204,
       "errores": [],
       "descartes": {
         "combinación": 207,
-        "no disponible": 79,
+        "no disponible": 80,
         "forma líquida": 57,
         "sobre": 5,
         "sin concentración": 37,
@@ -21,21 +21,23 @@
       }
     },
     "Locatel": {
-      "consultas_ok": 22,
-      "consultas_error": 0,
-      "productos": 528,
-      "filas": 206,
-      "errores": [],
+      "consultas_ok": 21,
+      "consultas_error": 1,
+      "productos": 481,
+      "filas": 191,
+      "errores": [
+        "metformina: HTTP Error 500: Internal Server Error"
+      ],
       "descartes": {
-        "combinación": 156,
-        "fuera de la lista": 60,
-        "sin principio activo en el nombre": 49,
+        "combinación": 141,
+        "fuera de la lista": 57,
+        "sin principio activo en el nombre": 38,
         "forma líquida": 24,
         "producto para gripa": 3,
         "sin concentración": 5,
-        "no disponible": 25,
+        "no disponible": 24,
         "oferta de paquete": 2,
-        "sin unidades": 4,
+        "sin unidades": 2,
         "forma no oral sólida": 10,
         "sobre": 2
       }
@@ -44,14 +46,14 @@
       "consultas_ok": 22,
       "consultas_error": 0,
       "productos": 202,
-      "filas": 124,
+      "filas": 123,
       "errores": [],
       "descartes": {
         "combinación": 28,
         "sin concentración": 3,
         "sin unidades": 2,
         "sin principio activo en el nombre": 29,
-        "forma líquida": 12,
+        "forma líquida": 13,
         "forma no oral sólida": 2,
         "oferta de paquete": 2
       }
