@@ -1,15 +1,24 @@
 {
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "farmacias": {
     "La Rebaja": {
-      "consultas_ok": 0,
-      "consultas_error": 22,
-      "productos": 0,
-      "filas": 0,
-      "errores": [
-        "robots.txt: HTTP Error 500: Internal Server Error"
-      ],
-      "descartes": {}
+      "consultas_ok": 22,
+      "consultas_error": 0,
+      "productos": 617,
+      "filas": 210,
+      "errores": [],
+      "descartes": {
+        "combinación": 208,
+        "no disponible": 72,
+        "forma líquida": 58,
+        "sobre": 5,
+        "sin concentración": 37,
+        "producto para gripa": 6,
+        "oferta de paquete": 2,
+        "fuera de la lista": 10,
+        "forma no oral sólida": 11,
+        "sin principio activo en el nombre": 1
+      }
     },
     "Locatel": {
       "consultas_ok": 22,
@@ -34,15 +43,15 @@
     "Olímpica": {
       "consultas_ok": 22,
       "consultas_error": 0,
-      "productos": 202,
+      "productos": 203,
       "filas": 124,
       "errores": [],
       "descartes": {
-        "combinación": 28,
+        "combinación": 27,
         "sin concentración": 3,
         "sin unidades": 2,
-        "sin principio activo en el nombre": 29,
-        "forma líquida": 12,
+        "sin principio activo en el nombre": 30,
+        "forma líquida": 13,
         "forma no oral sólida": 2,
         "oferta de paquete": 2
       }
