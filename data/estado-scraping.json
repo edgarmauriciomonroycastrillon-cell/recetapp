@@ -1,22 +1,22 @@
 {
-  "fecha": "2027-01-01",
+  "fecha": "2027-01-02",
   "farmacias": {
     "La Rebaja": {
       "consultas_ok": 22,
       "consultas_error": 0,
-      "productos": 617,
-      "filas": 210,
+      "productos": 565,
+      "filas": 196,
       "errores": [],
       "descartes": {
-        "combinación": 208,
-        "no disponible": 72,
-        "forma líquida": 58,
-        "sobre": 5,
-        "sin concentración": 37,
+        "combinación": 192,
+        "no disponible": 64,
+        "forma líquida": 50,
+        "sobre": 4,
+        "sin concentración": 35,
         "producto para gripa": 6,
         "oferta de paquete": 2,
-        "fuera de la lista": 10,
-        "forma no oral sólida": 11,
+        "fuera de la lista": 8,
+        "forma no oral sólida": 10,
         "sin principio activo en el nombre": 1
       }
     },
